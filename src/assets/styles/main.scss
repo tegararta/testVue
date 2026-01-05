@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;1,400&family=Playfair+Display:ital,wght@0,400;1,400&display=swap');
+
+@import './variables';
+@import './mixins';
+@import './reset';
+
+:root {
+  --bg-dark: #{$bg-dark};
+  --primary-lime: #{$primary-lime};
+  --font-body: #{$font-body};
+  --font-display: #{$font-display};
+}
+
+body {
+  font-family: var(--font-body);
+}
+
+h1, h2 {
+  font-family: var(--font-display);
+}
